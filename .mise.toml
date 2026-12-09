@@ -2,7 +2,7 @@
 # tasks, so `mise run check` locally is what the pipeline checks.
 
 [tools]
-neovim = "0.12.7"
+neovim = "0.13.0"
 stylua = "2.6.0"
 
 [tasks.test]
