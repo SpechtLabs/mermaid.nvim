@@ -1,0 +1,15 @@
+[tools]
+neovim = "0.12.7"
+stylua = "2.6.0"
+
+[tasks.test]
+description = "Headless tests (render tests are skipped when mmdr is not on PATH)"
+run = "nvim --headless -u NONE -l tests/run.lua"
+
+[tasks.lint]
+description = "stylua --check"
+run = "stylua --check ."
+
+[tasks.ci]
+description = "Everything GitHub Actions runs"
+depends = ["lint", "test"]
