@@ -3,7 +3,7 @@
 
 [tools]
 neovim = "0.13.0"
-stylua = "2.6.0"
+stylua = "2.7.0"
 
 [tasks.test]
 description = "Run the headless tests (render tests are skipped without mmdr on PATH)"
